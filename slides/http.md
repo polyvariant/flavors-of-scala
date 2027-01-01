@@ -11,7 +11,7 @@ To answer this question, let's put ourselves in shoes of a CTO of a new startup.
 
 # HTTP
 
-<img class="absolute top-5 right-50 w-100" alt="" src="./Boardroom_Suggestion.jpg" />
+<img class="absolute top-5 right-50 w-100" alt="" src="/Boardroom_Suggestion.jpg" />
 
 <span class="absolute top-8 left-125 font-bold text-black ">
 Making startup! First decision?!
@@ -63,9 +63,9 @@ Ported from Ruby.
 
 # Example: Artist collaborations
 
-<img class="absolute top-25 left-10 w-90" alt="" src="./sinatra.jpg" />
+<img class="absolute top-25 left-10 w-90" alt="" src="/sinatra.jpg" />
 
-<img class="absolute top-25 right-10 w-90" alt="" src="./aretha.jpg" />
+<img class="absolute top-25 right-10 w-90" alt="" src="/aretha.jpg" />
 
 <span class="absolute top-60 left-50 text-4xl font-bold bg-white text-black rotate-335">Could they work together?</span>
 
@@ -970,7 +970,7 @@ Let's go back to this question
 
 Do we really need `F[_]: Async: Monad: Clock: UUIDGen` to create **safe** applications?
 
-<img class="absolute top-60 left-100 w-100" alt="" src="./godfather.png" />
+<img class="absolute top-60 left-100 w-100" alt="" src="/godfather.png" />
 
 <v-click>
 

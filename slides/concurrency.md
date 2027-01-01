@@ -9,9 +9,9 @@ Now that we have:
 
 concurrency should be much easier right?
 
-<img class="absolute bottom-20 right-90 w-55" alt="" src="./anakin-2.png" /> <img class="absolute bottom-20 right-20 w-55" alt="" src="./padme-2.png" />
+<img class="absolute bottom-20 right-90 w-55" alt="" src="/anakin-2.png" /> <img class="absolute bottom-20 right-20 w-55" alt="" src="/padme-2.png" />
 
-<img class="absolute bottom-20 right-20 w-55" alt="" src="./padme-1.png" /> <span class="absolute bottom-20 right-20 text-4xl font-bold bg-white text-black rotate-335">YES!</span>
+<img class="absolute bottom-20 right-20 w-55" alt="" src="/padme-1.png" /> <span class="absolute bottom-20 right-20 text-4xl font-bold bg-white text-black rotate-335">YES!</span>
 
 </v-clicks>
 
@@ -528,7 +528,7 @@ Everyone was supposed to be happy! Right?
 
 You telling me I now need `F[_]: Async: Monad: Clock: UUIDGen` to run hello world?
 
-  <img class="absolute top-60 left-100 w-100" alt="" src="./godfather.png" />
+  <img class="absolute top-60 left-100 w-100" alt="" src="/godfather.png" />
 </v-click>
 
 <v-click>

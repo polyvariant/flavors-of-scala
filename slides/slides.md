@@ -72,14 +72,14 @@ layout: center
 </div>
 
 
-<img class="absolute top-25 left-10 w-90" alt="" src="./michal_plachta.png" />
+<img class="absolute top-25 left-10 w-90" alt="" src="/michal_plachta.png" />
 
-<img class="absolute top-25 right-10 w-90" alt="" src="./michal_pawlik.jpg" />
+<img class="absolute top-25 right-10 w-90" alt="" src="/michal_pawlik.jpg" />
 
 
 <v-click>
 
-<img class="absolute top-50 left-80 w-90 bg-white rotate-5" alt="" src="./SiriusXM.png" />
+<img class="absolute top-50 left-80 w-90 bg-white rotate-5" alt="" src="/SiriusXM.png" />
 
 </v-click>
 
@@ -259,7 +259,7 @@ The same thing in Scala
 
 <v-click>
 
-<img class="absolute bottom-20 right-20 w-80" alt="" src="./the-office-wow.webp" />
+<img class="absolute bottom-20 right-20 w-80" alt="" src="/the-office-wow.webp" />
 <span class="absolute bottom-50 left-20 text-4xl font-bold bg-white text-black rotate-5">CONVENIENCE</span>
 
 </v-click>
@@ -296,19 +296,19 @@ layout: center
 # Happening now...
 
 <v-click>
-  <img class="absolute top-20 left-20 w-180" alt="" src="./capybara.jpeg" />
+  <img class="absolute top-20 left-20 w-180" alt="" src="/capybara.jpeg" />
 </v-click>
 
 <v-click>
-  <img class="absolute top-40 left-20 w-200" alt="" src="./gears.png" />
+  <img class="absolute top-40 left-20 w-200" alt="" src="/gears.png" />
 </v-click>
 
 <v-click>
-  <img class="absolute top-40 left-20 w-200" alt="" src="./ox.png" />
+  <img class="absolute top-40 left-20 w-200" alt="" src="/ox.png" />
 </v-click>
 
 <v-click>
-  <img class="absolute top-45 left-20 w-210 rotate-350" alt="" src="./cyfra.png" />
+  <img class="absolute top-45 left-20 w-210 rotate-350" alt="" src="/cyfra.png" />
 </v-click>
 
 <v-click>
@@ -352,9 +352,9 @@ layout: center
 </div>
 
 
-<img class="absolute top-25 left-30 w-70" alt="" src="./michal_plachta.png" />
+<img class="absolute top-25 left-30 w-70" alt="" src="/michal_plachta.png" />
 
-<img class="absolute top-25 right-30 w-70" alt="" src="./michal_pawlik.jpg" />
+<img class="absolute top-25 right-30 w-70" alt="" src="/michal_pawlik.jpg" />
 
 
 <div class="absolute bottom-30 left-26 text-4xl font-bold">
